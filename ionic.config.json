@@ -1,0 +1,7 @@
+{
+  "name": "invoice-safe",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
